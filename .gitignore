@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+terraform.tfvars
+*.auto.tfvars
+
+# SSH keys
+.ssh/
+
+# Kubernetes credentials
+.kube/
+kubeconfig
+*.kubeconfig
+
+# Environment files
+.env
+.env.*
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
